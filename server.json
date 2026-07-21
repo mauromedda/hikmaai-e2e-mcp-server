@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "hikma-e2e": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {}
+    }
+  }
+}
